@@ -32,11 +32,13 @@ _위키 백과 참고하여 작성함_
 ![image](https://user-images.githubusercontent.com/35909740/214222603-75b49c46-6b05-4bfb-9186-1a8352ecd6e5.png)
 
 
-
-
-
 ***
-## step 3. 윈도우로cmd 라즈베리파이 접속하기
+## step 3. 윈도우 cmd(명령 프롬프트) 라즈베리파이 접속하기
+
+
+
+
+
 
  [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 
