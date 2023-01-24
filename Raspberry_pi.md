@@ -1,6 +1,6 @@
 # Raspberry Page
 
-# step 1. install Raspberry_pi OS
+##  step 1. install Raspberry_pi OS
 
 > 
 
