@@ -16,7 +16,8 @@ _위키 백과 참고하여 작성함_
 ##  step 1. install Raspberry_pi OS
 라즈베리파이 os 설치하기 (window version)
 라즈베리파이 설치기는 이미지 파일로 파일을 만든다고 해서 라즈베리파이 이미저를 사용해서 os를 설치한다.<br>
-8GB이상의 sd카드를 카드 리더기에 꽂고 pc와 연결한다. 그리고 라즈베리파이 이미저로 해당 sd카드에 라즈베리파이os를 설치한다.
+8GB이상의 sd카드를 카드 리더기에 꽂고 pc와 연결한다. <br>
+그리고 라즈베리파이 이미저로 해당 sd카드에 라즈베리파이os를 설치한다.
 
 [다운로드 페이지](https://www.raspberrypi.com/software/)
 
