@@ -13,9 +13,25 @@
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
 ### LED 제어
- 회로 만들어 넣고
- 코드 만들어 넣고
- 각 제어문의 설명 넣고
+
+![image](https://user-images.githubusercontent.com/35909740/227426953-31d3b281-da0b-4f77-af36-a6896c2813ca.png)
+핀 설정방법 / 자료형
+
+회로 만들어 넣고 / 프리징
+
+![image](https://user-images.githubusercontent.com/35909740/227427071-b2447042-0eba-4fff-b52c-0ce395a329a8.png)
+점퍼케이블 연결 방법
+
+![image](https://user-images.githubusercontent.com/35909740/227427475-c14df20d-ce44-4100-9d98-d126621dda42.png)
+PWM 제어 설명
+
+
+***
+
+센서(Digital, Analog)
+![image](https://user-images.githubusercontent.com/35909740/227427792-8b4e7f2b-6682-4cb9-9a2e-5ed751f59e99.png)
+
+
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
