@@ -31,6 +31,7 @@ PWM 제어 설명
 ### 센서(Digital, Analog)
 ![image](https://user-images.githubusercontent.com/35909740/227427792-8b4e7f2b-6682-4cb9-9a2e-5ed751f59e99.png)
 
+![image](https://user-images.githubusercontent.com/35909740/227429034-d5f1c0b8-cfda-46da-b1c2-49624de474d1.png)
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
