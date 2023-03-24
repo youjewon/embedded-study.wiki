@@ -29,9 +29,21 @@ PWM 제어 설명
 ***
 
 ### 센서(Digital, Analog)
-![image](https://user-images.githubusercontent.com/35909740/227427792-8b4e7f2b-6682-4cb9-9a2e-5ed751f59e99.png)
+![image](https://user-images.githubusercontent.com/35909740/227429467-086c2056-a772-49ab-b9ca-1d2e524769fe.png)
+아날로그와 디지털의 차이
 
-![image](https://user-images.githubusercontent.com/35909740/227429034-d5f1c0b8-cfda-46da-b1c2-49624de474d1.png)
+조도센서 회로도
+
+![image](https://user-images.githubusercontent.com/35909740/227429603-2f5c7f8d-7f11-434f-b9c6-5befd423066a.png)
+
+// 비교연산자 + 조건문
+
+// 조도센서 + LED 회로도
+// 조도센서로 LED 제어하는 코드
+
+// 버튼 설명
+// 버튼 연결 회로도
+
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
