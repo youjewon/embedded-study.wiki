@@ -28,7 +28,7 @@ PWM 제어 설명
 
 ***
 
-센서(Digital, Analog)
+### 센서(Digital, Analog)
 ![image](https://user-images.githubusercontent.com/35909740/227427792-8b4e7f2b-6682-4cb9-9a2e-5ed751f59e99.png)
 
 
