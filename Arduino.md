@@ -9,6 +9,8 @@
 ![image](https://user-images.githubusercontent.com/35909740/226745930-5c32a638-e752-497e-8df2-a038d3631919.png)
 [아두이노 IDE 다운로드](Arduino.cc)
 
+![image](https://user-images.githubusercontent.com/35909740/227775819-2e4904d5-20c7-4b1e-b0b9-eddc1d2884a6.png)
+
 ![image](https://user-images.githubusercontent.com/35909740/226746121-6a0f3d0b-fad5-444a-883d-57df61aaee7e.png)
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
@@ -36,20 +38,24 @@ PWM 제어 설명
 
 ![image](https://user-images.githubusercontent.com/35909740/227429603-2f5c7f8d-7f11-434f-b9c6-5befd423066a.png)
 
-// 비교연산자 + 조건문
+![image](https://user-images.githubusercontent.com/35909740/227774894-00ffab66-6bbd-4ef2-a509-56e912fb9a2e.png)
+연산자 종류
 
-// 조도센서 + LED 회로도
-// 조도센서로 LED 제어하는 코드
+![image](https://user-images.githubusercontent.com/35909740/227775179-4f42caf2-5b69-48e8-b44c-63750e3bfc6b.png)
 
-// 버튼 설명
-// 버튼 연결 회로도
+![image](https://user-images.githubusercontent.com/35909740/227776981-c09b4538-908e-47bf-9b63-419261e76a9e.png)
+// 회로도
+
+![image](https://user-images.githubusercontent.com/35909740/227777268-87176bb3-bb4a-4ee8-8eb8-e3cfa8bad96f.png)
+
 
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
 
-
+// 버튼 설명
+// 버튼 연결 회로도
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
