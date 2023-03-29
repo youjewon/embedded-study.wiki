@@ -16,15 +16,16 @@
 ***
 ### LED 제어
 
+![image](https://user-images.githubusercontent.com/35909740/227725528-7a55f3ec-b606-44c9-b24e-f5463d3d1f3f.png)
+점퍼케이블 연결 방법
+
 ![image](https://user-images.githubusercontent.com/35909740/227426953-31d3b281-da0b-4f77-af36-a6896c2813ca.png)
 핀 설정방법 / 자료형
 
-![image](https://user-images.githubusercontent.com/35909740/227725528-7a55f3ec-b606-44c9-b24e-f5463d3d1f3f.png)
-
 ![image](https://user-images.githubusercontent.com/35909740/227427071-b2447042-0eba-4fff-b52c-0ce395a329a8.png)
-점퍼케이블 연결 방법
 
-![image](https://user-images.githubusercontent.com/35909740/227427475-c14df20d-ce44-4100-9d98-d126621dda42.png)
+
+![image](https://user-images.githubusercontent.com/35909740/228498235-104b9de4-a31e-45cb-bccb-48f7f1c5efd8.png)
 PWM 제어 설명
 
 
