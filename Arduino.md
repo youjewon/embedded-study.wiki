@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/35909740/226745865-660aa470-6b1e-424b-acf9-2b58ddb8642e.png)
 
 ![image](https://user-images.githubusercontent.com/35909740/226745930-5c32a638-e752-497e-8df2-a038d3631919.png)
-아두이노 다운로드 : <arduino.cc>
+[아두이노 다운로드](arduino.cc)
 
 ![image](https://user-images.githubusercontent.com/35909740/227775819-2e4904d5-20c7-4b1e-b0b9-eddc1d2884a6.png)
 
