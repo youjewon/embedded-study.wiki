@@ -89,8 +89,6 @@ sudo chown -R pi * vscode에서 접속한 ssh의 터미널에 입력해 권한�
 
 접속한 ssh에서 파이썬도 설치를 진행해주고....
 
-<img src="https://user-images.githubusercontent.com/35909740/214270747-21086e66-1e49-43f9-a73e-558b442bde8f.png" height="300" width="700">
-
 여기까지 하면 라즈베리파이의 개발환경은 거의 마무리 되었다. 마지막으로 Project파일을 만들고 마무리 하도록 하겠다.
 
 터미널에서 sudo mkdir Project로 파일을 만들고 sudo namo main.py로 파이썬 파일을 만들고 - 끝 -
