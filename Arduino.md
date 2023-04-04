@@ -68,3 +68,9 @@ PWM 제어 설명
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
+
+### 모터
+![image](https://user-images.githubusercontent.com/35909740/229747992-cdcc6761-5332-46d5-863f-0630a06aebc5.png)
+
+[돌아가기](https://github.com/youjewon/embedded-study/wiki)
+***
