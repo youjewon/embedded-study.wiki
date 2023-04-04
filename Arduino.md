@@ -57,6 +57,7 @@ PWM 제어 설명
 
 // 버튼 설명
 // 버튼 연결 회로도
+[버튼 참고자료](https://kocoafab.cc/tutorial/view/526)
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
