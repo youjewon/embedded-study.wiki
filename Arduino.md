@@ -44,21 +44,27 @@ PWM 제어 설명
 
 ![image](https://user-images.githubusercontent.com/35909740/227775179-4f42caf2-5b69-48e8-b44c-63750e3bfc6b.png)
 
-![image](https://user-images.githubusercontent.com/35909740/227776981-c09b4538-908e-47bf-9b63-419261e76a9e.png)
 // 회로도
 
 ![image](https://user-images.githubusercontent.com/35909740/227777268-87176bb3-bb4a-4ee8-8eb8-e3cfa8bad96f.png)
 
+![image](https://user-images.githubusercontent.com/35909740/227776981-c09b4538-908e-47bf-9b63-419261e76a9e.png)
 
 
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
 
-// 버튼 설명
 // 버튼 연결 회로도
 [버튼 참고자료](https://kocoafab.cc/tutorial/view/526)
 
+![image](https://user-images.githubusercontent.com/35909740/229745321-f97ac57d-6e4e-4200-9f5b-7e07bb3b6930.png)
+
+![image](https://user-images.githubusercontent.com/35909740/229744056-5c10f08d-34b0-4a87-8433-b3077fc43629.png)
+
+![image](https://user-images.githubusercontent.com/35909740/229746604-237ca166-cc0d-4577-afcb-c574679dfb47.png)
+
+![image](https://user-images.githubusercontent.com/35909740/229747010-d267df4f-b1a3-4b42-9922-925502f591a5.png)
 
 [돌아가기](https://github.com/youjewon/embedded-study/wiki)
 ***
