@@ -9,6 +9,9 @@ _위키 백과 참고하여 작성함_
 
 <img src="https://user-images.githubusercontent.com/35909740/214217208-6311a419-878f-4f91-888e-0707f34a948f.png" height="500" width="600">
 
+> 라즈베리파이 핀맵 이미지(라즈베리파이4)<br>
+![image](https://github.com/youjewon/embedded-study/assets/35909740/9f07e096-58e5-457c-b980-a0d0d9d54cd9)
+
 <br><br>
 
  **라즈베리파이 os 설치하기 (window version)**<br>
