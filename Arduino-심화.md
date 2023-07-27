@@ -32,6 +32,10 @@ SX1278 LoRa 모듈을 사용하여 컨트롤러 측에서 전송된 신호를 �
 이와 같이 SX1276과 SX1278을 각각 컨트롤러와 RC카에 사용하여 양방향 무선 통신을 구현하면, 안전하고 원격에서 제어할 수 있는 아두이노 RC카를 만들 수 있습니다. 이러한 프로젝트는 로봇공학과 무선통신 분야에 관심이 있는 분들에게 흥미로운 경험을 제공할 수 있습니다.
 
 
+![image](https://github.com/youjewon/embedded-study/assets/35909740/116fe54a-e9a4-45f8-9a7d-9695d0b4b6c2)
+
+
+
 ***
 4채널 모터드라이버
 https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=221067674147
