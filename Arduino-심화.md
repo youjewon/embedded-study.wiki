@@ -34,6 +34,10 @@ SX1278 LoRa 모듈을 사용하여 컨트롤러 측에서 전송된 신호를 �
 
 ![image](https://github.com/youjewon/embedded-study/assets/35909740/116fe54a-e9a4-45f8-9a7d-9695d0b4b6c2)
 
+***
+LoRa 사용 예시 자료
+
+https://www.youtube.com/watch?v=u3F81wJ0PF8
 
 
 ***
