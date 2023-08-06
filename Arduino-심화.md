@@ -44,6 +44,9 @@ LoRa 사용 예시 자료
 
 https://www.youtube.com/watch?v=u3F81wJ0PF8
 
+***
+패러글라이딩 원리
+https://www.youtube.com/watch?v=nMEEFraLf6o
 
 ***
 4채널 모터드라이버
