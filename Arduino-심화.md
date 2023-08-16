@@ -63,6 +63,10 @@ LoRa 사용 예시 자료
 패러글라이딩 원리
 https://www.youtube.com/watch?v=nMEEFraLf6o
 
+이륙방법
+https://www.youtube.com/watch?v=yycEE4_XFYk
+
+
 ***
 4채널 모터드라이버
 https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=221067674147
