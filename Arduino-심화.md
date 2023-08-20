@@ -69,7 +69,9 @@ https://www.youtube.com/watch?v=yycEE4_XFYk
 
 ***
 4채널 모터드라이버
+
 https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=roboholic84&logNo=221067674147
+https://blog.naver.com/roboholic84/221067674147
 
 모터드라이버 선택 팁
 https://m.blog.naver.com/roboholic84/222857966667
