@@ -77,4 +77,5 @@ https://blog.naver.com/roboholic84/221067674147
 https://m.blog.naver.com/roboholic84/222857966667
 
 ***
-
+sLory 제어 영상
+https://github.com/youjewon/embedded-study/issues/1
