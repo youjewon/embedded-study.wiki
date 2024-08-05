@@ -15,4 +15,4 @@
 [C 공부](https://github.com/youjewon/embedded-study/wiki/C_Language)
 
 
-[CPP 공부]
+[CPP 공부](https://github.com/youjewon/embedded-study/wiki/CPP_Language)
