@@ -97,5 +97,173 @@ void loop() {
 ```
 웹캠을 통해 CPP로 얼굴인식을 하면 Serial을 통해서 신호를 보내고 값에 따라 LED를 제어하는 코드
 
+## 트레이싱 구현
+```cpp
+#include <opencv2/opencv.hpp>
+#include <iostream>
+#include "SerialPort.hpp"
 
+using namespace cv;
+using namespace std;
+
+int main() {
+    // 시리얼 포트 연결
+    SerialPort arduino("COM3"); // Arduino 연결 포트
+
+    if (!arduino.isConnected()) {
+        cout << "Arduino에 연결되지 않았습니다." << endl;
+        return -1;
+    }
+
+    // 얼굴 인식 모델 로드
+    CascadeClassifier faceCascade;
+    faceCascade.load("haarcascade_frontalface_default.xml");
+
+    if (faceCascade.empty()) {
+        cout << "얼굴 인식 모델을 로드할 수 없습니다." << endl;
+        return -1;
+    }
+
+    VideoCapture cap(0); // 웹캠 연결
+
+    if (!cap.isOpened()) {
+        cout << "카메라에 연결할 수 없습니다." << endl;
+        return -1;
+    }
+
+    // 해상도 및 각 구역 크기 설정
+    int frameWidth = 640;
+    int frameHeight = 480;
+    int smallCenterSize = 100;
+    int largeWidth = (frameWidth - smallCenterSize) / 2;
+    int largeHeight = (frameHeight - smallCenterSize) / 2;
+
+    // 각 구역 정의
+    Rect rect1(0, 0, largeWidth, largeHeight);                      // 좌상단
+    Rect rect2(largeWidth, 0, smallCenterSize, largeHeight);        // 상단 중앙
+    Rect rect3(largeWidth + smallCenterSize, 0, largeWidth, largeHeight); // 우상단
+    Rect rect4(0, largeHeight, largeWidth, smallCenterSize);        // 좌측 중단
+    Rect rect5(largeWidth, largeHeight, smallCenterSize, smallCenterSize); // 중앙
+    Rect rect6(largeWidth + smallCenterSize, largeHeight, largeWidth, smallCenterSize); // 우측 중단
+    Rect rect7(0, largeHeight + smallCenterSize, largeWidth, largeHeight); // 좌하단
+    Rect rect8(largeWidth, largeHeight + smallCenterSize, smallCenterSize, largeHeight); // 하단 중앙
+    Rect rect9(largeWidth + smallCenterSize, largeHeight + smallCenterSize, largeWidth, largeHeight); // 우하단
+
+    while (true) {
+        Mat frame;
+        cap >> frame;
+
+        // 얼굴 인식 및 구역 판별
+        vector<Rect> faces;
+        faceCascade.detectMultiScale(frame, faces, 1.1, 10);
+
+        for (Rect face : faces) {
+            // 얼굴 중심 좌표
+            Point faceCenter(face.x + face.width / 2, face.y + face.height / 2);
+            int regionNumber = 0;
+
+            // 얼굴이 위치한 구역 확인
+            if (rect1.contains(faceCenter)) regionNumber = 1;
+            else if (rect2.contains(faceCenter)) regionNumber = 2;
+            else if (rect3.contains(faceCenter)) regionNumber = 3;
+            else if (rect4.contains(faceCenter)) regionNumber = 4;
+            else if (rect5.contains(faceCenter)) regionNumber = 5;
+            else if (rect6.contains(faceCenter)) regionNumber = 6;
+            else if (rect7.contains(faceCenter)) regionNumber = 7;
+            else if (rect8.contains(faceCenter)) regionNumber = 8;
+            else if (rect9.contains(faceCenter)) regionNumber = 9;
+
+            // 구역 번호 전송
+            if (regionNumber != 0) {
+                string data = to_string(regionNumber) + "\n";
+                arduino.writeSerialPort(data.c_str(), data.length());
+                cout << "구역 번호: " << regionNumber << endl;
+            }
+
+            // 얼굴 표시
+            rectangle(frame, face, Scalar(255, 0, 0), 2);
+        }
+
+        // 각 구역의 사각형 표시
+        rectangle(frame, rect1, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect2, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect3, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect4, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect5, Scalar(0, 0, 255), 3); // 중앙은 빨간색
+        rectangle(frame, rect6, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect7, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect8, Scalar(0, 255, 0), 1);
+        rectangle(frame, rect9, Scalar(0, 255, 0), 1);
+
+        // 프레임 디스플레이
+        imshow("Face Detection with 9-grid Overlay", frame);
+        if (waitKey(30) >= 0) break;
+    }
+
+    cap.release();
+    destroyAllWindows();
+    return 0;
+}
+```
+
+## 아두이노 코드
+
+```ino
+#include <Servo.h>
+
+Servo servoX;  // X축 서보 모터
+Servo servoY;  // Y축 서보 모터
+
+int angleX = 75;
+int angleY = 60;
+
+const int minAngle = 0;
+const int maxAngle = 180;
+
+void setup() {
+  Serial.begin(9600);    // 시리얼 통신 시작
+  servoX.attach(5);      // 서보 모터 X축 핀 설정
+  servoY.attach(6);      // 서보 모터 Y축 핀 설정
+  servoX.write(angleX);  // 초기 각도 설정
+  servoY.write(angleY);  // 초기 각도 설정
+}
+
+void loop() {
+  if (Serial.available() > 0) {
+
+    int regionNumber = Serial.parseInt();
+    Serial.println(regionNumber);
+
+    if (regionNumber >= 1 && regionNumber <= 9) {
+      if (regionNumber == 1) {
+        angleX = min(maxAngle, angleX - 1);
+        angleY = min(maxAngle, angleY + 1);
+      } else if (regionNumber == 2) {
+        angleY = min(maxAngle, angleY + 1);
+      } else if (regionNumber == 3) {
+        angleX = max(minAngle, angleX + 1);
+        angleY = min(maxAngle, angleY + 1);
+      } else if (regionNumber == 4) {
+        angleX = min(maxAngle, angleX - 1);
+      } else if (regionNumber == 5) {
+        // Center position, no change
+      } else if (regionNumber == 6) {
+        angleX = max(minAngle, angleX + 1);
+      } else if (regionNumber == 7) {
+        angleX = min(maxAngle, angleX + 1);
+        angleY = max(minAngle, angleY - 1);
+      } else if (regionNumber == 8) {
+        angleY = max(minAngle, angleY - 1);
+      } else if (regionNumber == 9) {
+        angleX = max(minAngle, angleX - 1);
+        angleY = max(minAngle, angleY - 1);
+      }
+      
+      // 서보 모터에 새 각도 적용
+      servoX.write(angleX);
+      servoY.write(angleY);
+    }
+  }
+}
+```
 
