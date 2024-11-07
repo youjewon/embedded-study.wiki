@@ -1,4 +1,4 @@
-# 얼굴 추적 FaceTracing
+# 얼굴 추적 FaceTracking
 
 모터 제어 
 
