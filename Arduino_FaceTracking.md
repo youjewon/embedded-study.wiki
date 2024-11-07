@@ -8,6 +8,9 @@ HS-311 모터
 <img src="https://github.com/user-attachments/assets/4c11a9ab-9665-44ae-9fc8-4e56e82fdf2d" width="300" height="200" />
 
 ## 얼굴 인식 테스트
+
+openCV의 "haarcascade_frontalface_default.xml" 얼굴인식 모델을 이용하여 테스트를 진행
+
 ### cpp코드
 ```cpp
 #include <opencv2/opencv.hpp>
@@ -68,6 +71,8 @@ int main() {
 }
 ```
 
+얼굴이 감지 되었을때 Serial통신을 통해 아두이노에 1, 0값을 전송
+
 ### 아두이노 코드
 
 ```ino
@@ -95,7 +100,7 @@ void loop() {
     }
 }
 ```
-웹캠을 통해 CPP로 얼굴인식을 하면 Serial을 통해서 신호를 보내고 값에 따라 LED를 제어하는 코드
+cpp코드의 Serial통신을 통해 전송받은 값(1,0)에 따라 LED on,off 제어
 
 ## 트레이싱 구현
 ```cpp
@@ -205,6 +210,7 @@ int main() {
     return 0;
 }
 ```
+웹캠 640x480화질 기준 중앙 100x100 크기의 중앙위치를 기준으로 9등분하여 각 위치에 따라 위치 값을 아두이노에 Serial통신으로 전송
 
 ## 아두이노 코드
 
@@ -266,4 +272,6 @@ void loop() {
   }
 }
 ```
+
+Serial통신으로 받은 값에 따라 카메라가 중앙에 위치 할 수 있도록 모터를 제어
 
